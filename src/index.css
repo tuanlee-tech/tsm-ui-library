@@ -1,0 +1,25 @@
+/* ==================== src/theme.css ==================== */
+/* Ghi đè các biến màu của TSM-UI bằng tông tím hiện đại */
+
+:root {
+  --color-primary: #6366f1; /* Indigo */
+  --color-primary-dark: #4f46e5;
+  --color-background: #0b1120;
+  --color-background-light: #1e1b4b;
+  --color-background-lighter: #312e81;
+  --color-border: #4338ca;
+  --color-border-light: #6366f1;
+  --color-text: #f1f5f9;
+  --color-text-secondary: #c7d2fe;
+  --color-text-muted: #a5b4fc;
+  --color-error: #f43f5e;
+  --color-success: #10b981;
+  --color-warning: #fbbf24;
+}
+
+/* (Tùy chọn) Thêm hiệu ứng nhỏ */
+body {
+  background: var(--color-background);
+  color: var(--color-text);
+  transition: background 0.3s ease, color 0.3s ease;
+}
